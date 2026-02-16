@@ -1,0 +1,433 @@
+/* .profileContainer {
+  padding: 1rem;
+}
+
+.profileContainer h1 {
+  text-align: center;
+  color: #00ffc2;
+  margin-bottom: 2rem;
+}
+
+.balanceCard {
+  background-color: #33334f;
+  padding: 1.5rem;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+  margin-bottom: 2rem;
+}
+
+.balanceCard h2 {
+  color: #f7a072;
+  margin-bottom: 0.5rem;
+}
+
+.balanceAmount {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #e4e6eb;
+}
+
+.actions {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.depositBtn,
+.withdrawBtn {
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.depositBtn {
+  background-color: #00ffc2;
+  color: #000;
+}
+
+.withdrawBtn {
+  background-color: #ff4d4d;
+  color: #fff;
+}
+
+.depositBtn:hover {
+  background-color: #00e6ac;
+}
+
+.withdrawBtn:hover {
+  background-color: #e63e3e;
+}
+
+.historyTitle {
+  color: #e4e6eb;
+  border-bottom: 2px solid #33334f;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.historyList {
+  list-style: none;
+  padding: 0;
+}
+
+.historyList li {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.75rem 0.5rem;
+  margin-bottom: 0.5rem;
+  border-radius: 5px;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.2);
+}
+
+.winItem {
+  background-color: #1f3d3d;
+  border-left: 5px solid #00ffc2;
+}
+
+.lossItem {
+  background-color: #3d1f1f;
+  border-left: 5px solid #ff4d4d;
+}
+
+.depositItem {
+  background-color: #2d3d1f;
+  border-left: 5px solid #a5ff00;
+}
+
+.withdrawItem {
+  background-color: #3d2d1f;
+  border-left: 5px solid #ffb000;
+}
+
+.type {
+  font-weight: bold;
+  flex: 1;
+}
+
+.details {
+  flex: 2;
+  text-align: right;
+}
+
+.date {
+  flex: 1;
+  text-align: right;
+  opacity: 0.7;
+}
+
+.note {
+  font-size: 0.8rem;
+  margin-top: 1rem;
+  color: #999;
+  text-align: center;
+}
+
+.modalBackdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+}
+
+.modal {
+  background-color: #2b2b3f;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+  text-align: center;
+  width: 90%;
+  max-width: 400px;
+}
+
+.starOptions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  justify-content: center;
+  margin: 1rem 0;
+}
+
+.starOption {
+  padding: 0.6rem 1rem;
+  background: #444;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.starOption:hover {
+  background: #555;
+}
+
+.active {
+  background: #00ffc2;
+  color: #000;
+}
+
+.modalActions {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.confirmBtn,
+.cancelBtn {
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.confirmBtn {
+  background-color: #00ffc2;
+  color: #000;
+}
+
+.cancelBtn {
+  background-color: #999;
+  color: #fff;
+}
+
+.confirmBtn:hover {
+  background-color: #00e6ac;
+}
+
+.cancelBtn:hover {
+  background-color: #777;
+} */
+
+
+
+
+
+
+
+
+
+
+
+
+/* ===== Контейнер ===== */
+.profileContainer {
+  width: 100%;
+  max-width: 380px;
+  margin: 0 auto;
+  padding: 1rem;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+/* ===== Заголовок ===== */
+.profileContainer h1 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #00ffc2;
+  margin-bottom: 1.2rem;
+  text-shadow: 0 0 10px rgba(0, 255, 200, 0.4);
+}
+
+/* ===== Баланс карточка ===== */
+.balanceCard {
+  width: 100%;
+  background: #10151f;
+  padding: 1.3rem;
+  border-radius: 16px;
+  border: 2px solid rgba(0, 255, 200, 0.3);
+  box-shadow: 0 0 15px rgba(0, 255, 200, 0.15);
+  margin-bottom: 1.6rem;
+  box-sizing: border-box;
+}
+
+.balanceCard h2 {
+  color: #d9e8ff;
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.balanceAmount {
+  font-size: 2.3rem;
+  font-weight: 900;
+  color: #ffe770;
+  margin-bottom: 0.8rem;
+  text-shadow: 0 0 10px #ffdb58;
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+/* ===== Кнопки ===== */
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.depositBtn,
+.withdrawBtn {
+  padding: 0.6rem 1.2rem;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: 0.12s;
+}
+
+.depositBtn {
+  background: #00ff57;
+  color: #000;
+}
+
+.withdrawBtn {
+  background: #ff3b3b;
+  color: #fff;
+}
+
+.depositBtn:hover,
+.withdrawBtn:hover {
+  transform: scale(1.05);
+}
+
+/* ===== История ===== */
+.historyTitle {
+  text-align: left;
+  width: 100%;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #d6e2ff;
+  margin: 0.5rem 0 0.5rem;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.historyList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Карточка */
+.historyList li {
+  width: 100%;
+  background: #151e2a;
+  padding: 0.6rem 0.7rem;
+  border-radius: 8px;
+  margin-bottom: 0.6rem;
+  box-sizing: border-box;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Тип записи */
+.type {
+  font-weight: bold;
+  text-align: left;
+  color: white;
+}
+
+/* Сумма */
+.details {
+  font-size: 0.95rem;
+  text-align: right;
+}
+
+/* Дата */
+.date {
+  font-size: 0.75rem;
+  opacity: 0.6;
+  margin-left: 0.6rem;
+  white-space: nowrap;
+}
+
+/* Цветовые линии */
+.winItem {
+  border-left: 5px solid #00ff57;
+}
+
+.lossItem {
+  border-left: 5px solid #ff3b3b;
+}
+
+.depositItem {
+  border-left: 5px solid #3cc7ff;
+}
+
+.withdrawItem {
+  border-left: 5px solid #ffab00;
+}
+
+.modalBackdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+}
+
+.modal {
+  background-color: #2b2b3f;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+  text-align: center;
+  width: 90%;
+  max-width: 400px;
+}
+
+.starOptions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  justify-content: center;
+  margin: 1rem 0;
+}
+
+.starOption {
+  padding: 0.6rem 1rem;
+  background: #444;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.starOption:hover {
+  background: #555;
+}
+.loadMoreBtn {
+  margin: 10px auto;
+  display: block;
+  padding: 10px 16px;
+  background: #00ffc2;
+  color: #000;
+  font-weight: bold;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.loadMoreBtn:hover {
+  background: #00cf9b;
+}
